@@ -32,11 +32,20 @@ nav {
   color:rgb(218, 223, 156);
 }
 
-.logo image{
+
+.logo img {
+  /* width: 150%;
+  height: 10vh; */
+
+  width: 5vw;
+  object-fit: contain;
+
+  /* height: 10vh;
+  width: 10px;
   font-size: 1.8rem;
   font-weight: 700;
   color: #38bdf8;
-  letter-spacing: 2px;
+  letter-spacing: 2px; */
 }
 
 .nav-links {
